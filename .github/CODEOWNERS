@@ -1,0 +1,4 @@
+# Default repository code owners
+* Donald-pixel-bit
+/parser.py @Donald-pixel-bit
+/.github/ Donald-pixel-bit
